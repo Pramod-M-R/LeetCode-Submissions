@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0165-compare-version-numbers](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0165-compare-version-numbers) |
+| [0189-rotate-array](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/1768-merge-strings-alternately) |
 ## String
@@ -108,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Pramod-M-R/LeetCode-Submissions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
